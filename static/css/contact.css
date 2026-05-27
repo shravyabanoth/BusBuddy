@@ -1,0 +1,22 @@
+/* Contact Page Styling */
+body {
+    background: linear-gradient(to right, #654ea3, #eaafc8);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 20px;
+}
+
+h3 {
+    background: rgba(132, 115, 170, 0.2);
+    padding: 10px;
+    border-radius: 5px;
+    display: inline-block;
+    width: 80%;
+    margin: 5px auto;
+}

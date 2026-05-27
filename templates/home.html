@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bus Buddy - Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+</head>
+<body>
+    <h1>Welcome, {{ username }}!</h1>
+    <p>This is your Bus Buddy Dashboard.</p>
+    <nav>
+        <a href="{{ url_for('search') }}">Search Routes</a> |
+        <a href="{{ url_for('display') }}">Display Routes</a> |
+        <a href="{{ url_for('contact') }}">Contact Details</a> |
+        <a href="{{ url_for('about') }}">About</a> |
+        <a href="{{ url_for('logout') }}" style="color: red;">Logout</a>
+    </nav>
+</body>
+</html>

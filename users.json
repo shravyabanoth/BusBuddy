@@ -1,0 +1,18 @@
+
+{
+    "users": [
+        {
+            "username": "student1",
+            "password": "pass123"
+        },
+        {
+            "username": "student2",
+            "password": "secure456"
+        },
+        {
+            "username":"student3",
+            "password":"tyghj234"
+        }
+    ]
+}
+

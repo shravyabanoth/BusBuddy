@@ -1,0 +1,402 @@
+[
+    {
+        "busNumber": "1",
+        "driverName": "Laxma Reddy",
+        "driverContact": "9948029392",
+        "route": "Suraram to College",
+        "stops": ["Suraram","Jeedimetla","Shapur","Chintal","IDPL","Balanagar X Road","College"],
+        "time": "6:50 AM"
+    },
+    {
+        "busNumber": "2",
+        "driverName": "Ramachandraiah",
+        "driverContact": "7731914909",
+        "route": "Mehdipatnam to College",
+        "stops": ["Mehdipatnam","Rathibowli","Raya Dharga","Gachibowli","APPA Junction","College"],
+        "time": "7:05 AM"
+    },
+    {
+        "busNumber": "3",
+        "driverName": "Khaleel",
+        "driverContact": "9885026686",
+        "route": "Indira Park to College",
+        "stops": ["Indira Park","TDP Office","Ashok Nagar X Road (Before Khaman)","RTC X Road Sandhya Theatre","Bus Bhavan","Ramnagar Gundu","Vidya Nagar","Shivam Road","Amberpet","Ramanthapur Bharat Petrol pump","Alkapuri","Rock Town","Kamineni","College"],
+        "time": "7:05 AM"
+    },
+    {
+        "busNumber": "4",
+        "driverName": "Srisailam",
+        "driverContact": "9010448820",
+        "route": "Pedda Amberpet CheckPost to College",
+        "stops": ["Pedda Amberpet Checkpost","Laxma Reddy Palem","Word & Deed","Injapur","College"],
+        "time": "7:50 AM "
+    },
+    {
+    "busNumber": "5",
+    "driverName": "Sailu",
+    "driverContact": "9553445749",
+    "route": "Bollaram Railway Station  to College",
+    "stops": ["Bollaram Railway Station","Risala bazar","Macha Bollaram","Old Alwal IG Statue","Alwal Bus Stop","Lothukunta (China Bazar)" ,"Lal Bazar","Thirumalagiri" ,"Kharkhana (Adidas Showroom)" ,"YMC", "Street No.8 ", "College"],
+    "time": "7:00 AM"
+    },
+    {
+        "busNumber": "6",
+        "driverName": "Vishnu",
+        "driverContact": "9652451198",
+        "route": "Hastinapuram Signal to College",
+        "stops": ["Hastinapuram Signal","Bongloor","College"],
+        "time": "8:15 AM"
+    },
+    {
+        "busNumber": "7",
+        "driverName": "Madhukar Reddy",
+        "driverContact": "9963220970",
+        "route": "Vinayaka Nagar Bus Stop to College",
+        "stops": ["Vinayaka Nagar Bus Stop","Safil Guda" ,"Vani Nagar","Anutex ","Malkajgiri","Mirjalguda","Thukaramgate","Mettuguda" ,"College"],
+        "time": "7:25 AM"
+    },
+    {
+        "busNumber": "8",
+        "driverName": "Venkateshwarlu",
+        "driverContact": "7382805902",
+        "route": "Mother Dairy to College",
+        "stops": ["Mother Dairy","DD Colony (Hotel Management)","Prashanth Nagar (Shivam Road)","SBI/Bakers Q (Shivam Road)","Sri Ramana Theatre","Amberpet Dargah","TV Studio ","College"],
+        "time": "7:25 AM"
+    },
+    {
+        "busNumber": "9",
+        "driverName": " Rama Krishna",
+        "driverContact": "9700123734",
+        "route": "Vijaya Laxmi Theatre to College",
+        "stops": ["Vijaya Laxmi Theatre","Chintalkunta","Vishnu Theatre","Panama ","Prashanth Nagar Reliance Fresh","RED Tank","Area Hospital","College"],
+        "time": "8:00 AM"
+    },
+    {
+        "busNumber": "10",
+        "driverName": "Srinivas",
+        "driverContact": "9951108428",
+        "route": "Nalgonda X Road (Yashoda Hospital) to College",
+        "stops": ["Nalgonda X Road (Yashoda Hospital)","Chanchal Guda Jail","Madannapet","Dhobighat","Vinayak Nagar","Bharat Garden","Champapet","Sama Narasimha Reddy Garden ","Swagath Hotel ","College"],
+        "time": "7:35 AM"
+    },
+    {
+        "busNumber": "11",
+        "driverName": "Chilukaiah",
+        "driverContact": "6300290447",
+        "route": "Area Hospital(Vanasthalipuram) to College",
+        "stops": ["Area Hospital (Vanasthalipuram)","NGO's Bus Stop","BN Reddy (More)","College"],
+        "time": "08:15 AM"
+    },
+    {
+        "busNumber": "12",
+        "driverName": "Narsimha",
+        "driverContact": "9618125272",
+        "route": "Yamjal to College",
+        "stops": ["Yamjal","Manneguda X Road","Manneguda RTO office","College"],
+        "time": "08:20 AM"
+    },
+    {
+        "busNumber": "13",
+        "driverName": "Yadagiri Reddy",
+        "driverContact": "8019901377",
+        "route": "Satya Nagar to College",
+        "stops": ["Satya Nagar","Maruthi Nagar","Swetha Garden","Rajarajeswari Temple ","Mohan Nagar","New Nagole ","College"],
+        "time": "07:40 AM"
+    },
+    {
+        "busNumber": "14",
+        "driverName": "Amith ",
+        "driverContact": "8374345998",
+        "route": "Film Nagar to College",
+        "stops": ["Film Nagar","Jubilee Hill Check Post","TV9","Panjagutta"," Nims","Khairatabad","Abids","Big Bazar","Gujarathgally ","Koti Womens College ","Chadargattu ","IS Sadan","KarmanGhatt (Yadagiri Function Hall)","College"],
+        "time": "07:00 AM"
+    },
+    {
+        "busNumber": "15",
+        "driverName": "Sattar",
+        "driverContact": "9391702419",
+        "route": "Sitapalmandi to College",
+        "stops": ["Sitapalmandi","Namalagundu ","Warasiguda"," Warasiguda (ATM) ","Jamia Osmania Railway Station ","Adikmet (Clinic) ","Ram Nagar Gundu (Babai Hotel) ","Vidya Nagar(Turning point) 1","Andhra Mahila Sabha","Tilak Nagar","Vishal Shopping Mall","Hyd. Public School "," Pragathi Nagar Khaman ","Bharath Petrol pump ","BN Reddy(Bharath Petrol pump)","College"],
+        "time": "07:10 AM"
+    },
+    {
+        "busNumber": "16",
+        "driverName": "Yadaiah",
+        "driverContact": "9553651616",
+        "route": "Bagh Lingampally (Park) to College",
+        "stops": ["Bagh Lingampally (Park) ","Vidya Nagar","Shankar Mutt","Koranti (Fever Hospital) ","Tilak Nagar ","6 No. - Sriramana Theatre ","Police Line","Ali Café","RTO office","Musarambagh","TV Tower","DSNR","College"],
+        "time": "07:25 AM"
+    },
+    {
+        "busNumber": "17",
+        "driverName": "Narsimha Reddy",
+        "driverContact": "9849329857",
+        "route": "Ammuguda to College",
+        "stops": ["Ammuguda X Road","Sainikpuri X Road","AS Rao Nagar","Radhika Theatre","Ashok Nagar","Mallapur Bridge","Nacharam","College"],
+        "time": "07:10 AM"
+    },
+    {
+        "busNumber": "18",
+        "driverName": "Srinivas Reddy",
+        "driverContact": "7036577953",
+        "route": "Dammiguda to College",
+        "stops": ["Dammaiguda - Saketh","Kapra","North Kamala Nagar","HB Bus Stop","HB Colony II Phase","HB Colony I Phase","HMT","College"],
+        "time": "07:05 AM"
+    },
+    {
+        "busNumber": "19",
+        "driverName": "Anjaiah",
+        "driverContact": "9652224925",
+        "route": "City College to College",
+        "stops": ["City College","Afjal Gunj","Darushifa Majid","Nalgonda X Road","Yashoda Hospital","Super Bazar","TMC DSNR","College"],
+        "time": "07:35 AM"
+    },
+    {
+        "busNumber": "20",
+        "driverName": "Khadeer",
+        "driverContact": "9963195755",
+        "route": "Yadagiri Theatre to College",
+        "stops": ["Yadagiri Theatre","Swagath Hotel","Bhairamalguda","GJR Garden","Brahmana palli X road","College"],
+        "time": "07:50 AM"
+    },
+    {
+        "busNumber": "21",
+        "driverName": "Nagesh",
+        "driverContact": "9908016129",
+        "route": "TBA to College",
+        "stops": ["TBA","College"],
+        "time": "-"
+    },
+    {
+        "busNumber": "22",
+        "driverName": "M M Khan",
+        "driverContact": "9676346034",
+        "route": "Gaddi Annaram Municipal Office to College",
+        "stops": ["Gaddi Annaram Muncipal Office","Chowdi ","Saroor Nagar(Municipal Office)","HUDA Complex","Kothapet X Road","LB Nagar Metro station","College"],
+        "time": "07:40 AM"
+    },
+    {
+        "busNumber": "23",
+        "driverName": "Balram",
+        "driverContact": "6309044435",
+        "route": "Gandhi Nagar Khaman to College",
+        "stops": ["Gandhi Nagar Khaman","Kavadiguda (Kalpana, Praga Tools)","Musheerabad ","Padma Rao Nagar Chilkalguda","Tarnaka (Bata)","NGRI ","B.N. Reddy Reservoir","Sagar Complex","College"],
+        "time": "07:10 AM"
+    },
+    {
+        "busNumber": "24",
+        "driverName": "Narsimha Reddy",
+        "driverContact": "9866620077",
+        "route": "Liberty to College",
+        "stops": ["Liberty","Tata Show Room","Himayat Nagar X Road","Old MLA Quarters","Narayanguda","Kachiguda X Road","Vysya Hostel","Nimboliadda","Saidabad","IBP Pump","Singareni Colony","Green Park Colony","College"],
+        "time": "07:25 AM"
+    },
+    {
+        "busNumber": "25",
+        "driverName": "Agamaiah",
+        "driverContact": "9652229368",
+        "route": "Canara Nagar to College",
+        "stops": ["Canara Nagar","Medipally","Chengicherla X Road","Narapally","Jodumetla","ORR","College"],
+        "time": "07:25 AM"
+    },
+    {
+        "busNumber": "26",
+        "driverName": "Sandeep Reddy",
+        "driverContact": "9848904756",
+        "route": "Bandla Guda to College",
+        "stops": ["Bandla Guda","Indu Aranya","South End Park","Mansoorabad X Road","Ayyappa Temple","Sahara X Road","More","Chithraseema Colony","College"],
+        "time": "07:45 AM"
+    },
+    {
+        "busNumber": "27",
+        "driverName": "A. Sarvotham Reddy",
+        "driverContact": "9866917930",
+        "route": "Balapur X Road to College",
+        "stops": ["Balapur X Road","Lenin Nagar","Badangpet","Venkatadri Colony","MVSR College","Nadargul","Adibatla TCS","College"],
+        "time": "07:55 AM"
+    },
+    {
+        "busNumber": "28",
+        "driverName": "Murthy",
+        "driverContact": "9848135937",
+        "route": "Saroornagar Lake to College",
+        "stops": ["Saroornagar Lake","Sivaganga","RED Cross","DSNR","Astalaxmi Temple","LB Nagar","Collegee"],
+        "time": "07:40 AM"
+    },
+    {
+        "busNumber": "29",
+        "driverName": "Laxmi Narayana",
+        "driverContact": "9440940368",
+        "route": "Bandla Guda to College",
+        "stops": ["Bandla Guda","Anand Nagar","Ananthula Garden","Sujatha Hotel","College"],
+        "time": "07:45 AM"
+    },
+    {
+        "busNumber": "30",
+        "driverName": "Chelma Reddy",
+        "driverContact": "9010983392",
+        "route": "Gayatrinagar X Road to College",
+        "stops": ["Gayatrinagar X Road","Jillalaguda","Meerpet","Narayana IIT Olympiad School","Meerpet Police Station","Prashanth Hill X Road","College"],
+        "time": "07:50 AM"
+    },
+    {
+        "busNumber": "31",
+        "driverName": "Devaiah",
+        "driverContact": "9866005526",
+        "route": "Canara Nagar to College",
+        "stops": ["Canara Nagar","Pochamma Temple","Boduppal Depot","Amma Hospital","Injapur","College"],
+        "time": "07:40 AM"
+    },
+    {
+        "busNumber": "32",
+        "driverName": "Venkatesh",
+        "driverContact": "9603702214",
+        "route": "Chaitanyapuri  to College",
+        "stops": ["Chaitanyapuri","Jain Temple","Mohan Nagar","Sai Baba temple","College"],
+        "time": "07:35 AM"
+    },
+    {
+        "busNumber": "33",
+        "driverName": "Kareem",
+        "driverContact": "7032284862",
+        "route": "DSNR  to College",
+        "stops": ["DSNR","Rajadhani","Chaitanyapuri","RythuBazar","College"],
+        "time": "07:55 AM"
+    },
+    {
+        "busNumber": "34",
+        "driverName": "Kishan",
+        "driverContact": "9553471877",
+        "route": "TKR College  to College",
+        "stops": ["TKR College","Nandi Hills","Prashanth Hills X Road","Almasguda","Gurramguda","College"],
+        "time": "07:45 AM"
+    },
+    {
+        "busNumber": "35",
+        "driverName": "Srinivas",
+        "driverContact": "9951575889",
+        "route": "JNTU-Vivekananda Nagar to College",
+        "stops": ["JNTU-Vivekananda Nagar","Kukatpally","Y Junction","Bharath Nagar","Erragadda","SR Nagar(Circle)","Mythri Vanam","Ameerpet (Kanakadurga Temple)","Lal Bungalow","Life Style","HPS","Shopper's Stop","Anand Theatre","College"],
+        "time": "06:50 AM"
+    },
+    {
+        "busNumber": "36",
+        "driverName": "Sridhar Reddy",
+        "driverContact": "9550299927",
+        "route": "Nandi Hills to College",
+        "stops": ["Nandi Hills","Bharathi School","Manasa Garden","Hanuman Temple","B.D Reddy Garden","College"],
+        "time": "08:00 AM"
+    },
+    {
+        "busNumber": "37",
+        "driverName": "P. Dhasarath Reddy",
+        "driverContact": "9177770023",
+        "route": "Omkar Nagar(Petrol Pump) to College",
+        "stops": ["Omkar Nagar(Petrol Pump)","Central Grammar School","College"],
+        "time": "08:10 AM"
+    },
+    {
+        "busNumber": "38",
+        "driverName": "RamaChandra Reddy",
+        "driverContact": "9849286951",
+        "route": "Alpha School to College",
+        "stops": ["Alpha School","Chintalkunta","Agamaiah Colony","SBH ATM","Ganesh Temple","Red Tank","Vanitha Super Market","DPS School","College"],
+        "time": "07:55 AM"
+    },
+    {
+        "busNumber": "39",
+        "driverName": "Bikshapathi",
+        "driverContact": "9701166973",
+        "route": "TBA  to College",
+        "stops": ["TBA","College"],
+        "time": "-"
+    },
+    {
+        "busNumber": "40",
+        "driverName": "M. Rafi",
+        "driverContact": "9059307770",
+        "route": "Laxmi Nagar  to College",
+        "stops": ["Laxmi Nagar","Jyothi Nagar","Karahan Chowrasta","Attapur","Hyderguda","Upparapally ","Dairy Farm","Aramgar X Road","Chandrayan Gutta","DRDL","College"],
+        "time": "07:20 AM"
+    },
+    {
+        "busNumber": "41",
+        "driverName": "A. Raju",
+        "driverContact": "8309266162",
+        "route": "Nagaram X Roads to College",
+        "stops": ["Nagaram X Roads","Chakripuram","Kushaiguda","ECIL","SP Nagar","Kamala Nagar","Housing Board Phase-I","Lalapet","Ram Talkies","White House","Tarnaka","Alkapuri Road No 1","College"],
+        "time": "07:10 AM"
+    },
+    {
+        "busNumber": "42",
+        "driverName": "Laxma Reddy",
+        "driverContact": "9908304449",
+        "route": "SR College (CCMV Colony-Bodduppal) to College",
+        "stops": ["SR College (CCMV Colony-Bodduppal)","Indira Nagar","Boduppal X Road","Ambedkar Statue","NTR Statue","Bodduppal Khaman","Firzadiguda Khaman","Aditya Hospital","Uppal Bus Stand","Gandhi Statue","Current Junction","College"],
+        "time": "07:25 AM"
+    },
+    {
+        "busNumber": "43",
+        "driverName": "Asif",
+        "driverContact": "9515448661",
+        "route": "Hayathnagar(RTC College) to College",
+        "stops": ["Hayathnagar(RTC Colony)","Siva Sindhu","Govt High School","Sri Indu College","Vaidehi Colony","College"],
+        "time": "07:40 AM"
+    },
+    {
+        "busNumber": "44",
+        "driverName": "Srinivas Reddy",
+        "driverContact": "9849330986",
+        "route": "Tangrilla Apartments to College",
+        "stops": ["Tangrilla Apartments","ME Reddy Function Hall","Sushma Theatre","Raith bazar","Ravindra Bharathi School","College"],
+        "time": "08:05 AM"
+    },
+    {
+        "busNumber": "45",
+        "driverName": "Krishna Reddy",
+        "driverContact": "8125725624",
+        "route": "JNTU  to College",
+        "stops": ["JNTU","Nizampet X Road","Miyapur","Kondapur X Road ","Kothaguda","Anjaiah Nagar","ORR","College"],
+        "time": "07:05 AM"
+    },
+    {
+        "busNumber": "46",
+        "driverName": "Krishna",
+        "driverContact": "9396566657",
+        "route": "Bhagyalatha  to College",
+        "stops": ["Bhagyalatha","Hospital","Shanthi Nagar","Sarada Nagar","High Court Colony","Kamala Nagar","College"],
+        "time": "07:55 AM"
+    },
+    {
+        "busNumber": "47",
+        "driverName": " Ravinder Reddy",
+        "driverContact": "7382809308",
+        "route": "St No.8(Habsiguda)  to College",
+        "stops": ["St No.8 (Habsiguda)","Ramanthapur Church","Uppal","Nagole Bridge","Snehapuri","Rock Town Reliance Pump","BATA SBI","College"],
+        "time": "07:25 AM"
+    },
+    {
+        "busNumber": "48",
+        "driverName": " Devender",
+        "driverContact": "9490001410",
+        "route": "East Anand Bagh to College",
+        "stops": ["East Anand Bagh","ZTS","Carban","H.B. I Phase","Noma Function Hall","Chilakanagar","Srinivasa Heights(Bersheeba Church)","Survey Of India","College"],
+        "time": "07:10 AM"
+    },
+    {
+        "busNumber": "49",
+        "driverName": " Venkatesh",
+        "driverContact": "9948948797",
+        "route": "Shivaji Chowk to College",
+        "stops": ["Shivaji Chowk","Sai Nagar","Dathu Nagar","Mandamallamma","Anantha Reddy Garden","Gayathri Nagar","TKR Khaman","Alekhya Tower","Sagar Complex","College"],
+        "time": "07:50 AM"
+    },
+    {
+        "busNumber": "50",
+        "driverName": " Yadaiah",
+        "driverContact": "9985061819",
+        "route": "Kuntloor to College",
+        "stops": ["Kuntloor","Bharathi Petrol Pump","Bawarchi Hotel","Mandal Office (Hayathnagar)","RTC depot (Hayathnagar)","College"],
+        "time": "07:50 AM"
+    }
+]

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Routes</title>
+
+    <link rel="stylesheet" 
+    href="{{ url_for('static', filename='css/search.css') }}">
+</head>
+
+<body>
+    <h1>Search Bus by Area</h1>
+
+    <input type="text" id="searchInput" placeholder="Enter Area">
+    <button onclick="searchRoute()">Search</button>
+
+    <div id="results"></div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

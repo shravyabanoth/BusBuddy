@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bus Driver Contact Details</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Correct CSS File -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/contact.css') }}">
+
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: #34495e;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        th, td {
+            border: 1px solid #2c3e50;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #ca8cbf;
+            color: white;
+        }
+
+        tr:hover {
+            background-color: #3b5998;
+        }
+
+        @media (max-width: 600px) {
+            table, thead, tbody, th, td, tr {
+                display: block;
+            }
+
+            th {
+                display: none;
+            }
+
+            td {
+                text-align: right;
+                position: relative;
+                padding-left: 50%;
+            }
+
+            td::before {
+                content: attr(data-label);
+                position: absolute;
+                left: 0;
+                width: 50%;
+                padding-left: 10px;
+                text-align: left;
+                font-weight: bold;
+                color: #a9bab6;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bus Driver Contact Details</h1>
+    <p>Find all CVR bus driver contact details here.</p>
+</header>
+
+<table>
+<thead>
+<tr>
+    <th>Route No</th>
+    <th>Name</th>
+    <th>Phone No</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr><td data-label="Route No">1</td><td data-label="Name">Laxma Reddy</td><td data-label="Phone No">9948029392</td></tr>
+<tr><td data-label="Route No">2</td><td data-label="Name">Ramachandraiah</td><td data-label="Phone No">7731914909</td></tr>
+<tr><td data-label="Route No">3</td><td data-label="Name">Khaleel</td><td data-label="Phone No">9885026686</td></tr>
+<tr><td data-label="Route No">4</td><td data-label="Name">Srisailam</td><td data-label="Phone No">9010448820</td></tr>
+<tr><td data-label="Route No">5</td><td data-label="Name">Sailu</td><td data-label="Phone No">9553445749</td></tr>
+<tr><td data-label="Route No">6</td><td data-label="Name">Vishnu</td><td data-label="Phone No">9652451198</td></tr>
+<tr><td data-label="Route No">7</td><td data-label="Name">Madhukar Reddy</td><td data-label="Phone No">9963220970</td></tr>
+<tr><td data-label="Route No">8</td><td data-label="Name">Venkateshwarlu</td><td data-label="Phone No">7382805902</td></tr>
+<tr><td data-label="Route No">9</td><td data-label="Name">Rama Krishna</td><td data-label="Phone No">9700123734</td></tr>
+<tr><td data-label="Route No">10</td><td data-label="Name">Srinivas</td><td data-label="Phone No">9951108428</td></tr>
+<tr><td data-label="Route No">11</td><td data-label="Name">Chilukaiah</td><td data-label="Phone No">6300290447</td></tr>
+<tr><td data-label="Route No">12</td><td data-label="Name">Narsimha</td><td data-label="Phone No">9618125272</td></tr>
+<tr><td data-label="Route No">13</td><td data-label="Name">Yadagiri Reddy</td><td data-label="Phone No">8019901377</td></tr>
+<tr><td data-label="Route No">14</td><td data-label="Name">Amith</td><td data-label="Phone No">8374345998</td></tr>
+<tr><td data-label="Route No">15</td><td data-label="Name">Sattar</td><td data-label="Phone No">9391702419</td></tr>
+<tr><td data-label="Route No">16</td><td data-label="Name">Yadaiah</td><td data-label="Phone No">9553651616</td></tr>
+<tr><td data-label="Route No">17</td><td data-label="Name">Narsimha Reddy</td><td data-label="Phone No">9849329857</td></tr>
+<tr><td data-label="Route No">18</td><td data-label="Name">Srinivas Reddy</td><td data-label="Phone No">7036577953</td></tr>
+<tr><td data-label="Route No">19</td><td data-label="Name">Anjaiah</td><td data-label="Phone No">9652224925</td></tr>
+<tr><td data-label="Route No">20</td><td data-label="Name">Khadeer</td><td data-label="Phone No">9963195755</td></tr>
+<tr><td data-label="Route No">21</td><td data-label="Name">Nagesh</td><td data-label="Phone No">9908016129</td></tr>
+<tr><td data-label="Route No">22</td><td data-label="Name">M M Khan</td><td data-label="Phone No">9676346034</td></tr>
+<tr><td data-label="Route No">23</td><td data-label="Name">Balram</td><td data-label="Phone No">6309044435</td></tr>
+<tr><td data-label="Route No">24</td><td data-label="Name">Narsimha Reddy</td><td data-label="Phone No">9866620077</td></tr>
+<tr><td data-label="Route No">25</td><td data-label="Name">Agamaiah</td><td data-label="Phone No">9652229368</td></tr>
+<tr><td data-label="Route No">26</td><td data-label="Name">Sandeep Reddy</td><td data-label="Phone No">9848904756</td></tr>
+<tr><td data-label="Route No">27</td><td data-label="Name">A. Sarvotham Reddy</td><td data-label="Phone No">9866917930</td></tr>
+<tr><td data-label="Route No">28</td><td data-label="Name">Murthy</td><td data-label="Phone No">9848135937</td></tr>
+<tr><td data-label="Route No">29</td><td data-label="Name">Laxmi Narayana</td><td data-label="Phone No">9440940368</td></tr>
+<tr><td data-label="Route No">30</td><td data-label="Name">Chelma Reddy</td><td data-label="Phone No">9010983392</td></tr>
+<tr><td data-label="Route No">31</td><td data-label="Name">Devaiah</td><td data-label="Phone No">9866005526</td></tr>
+<tr><td data-label="Route No">32</td><td data-label="Name">Venkatesh</td><td data-label="Phone No">9603702214</td></tr>
+<tr><td data-label="Route No">33</td><td data-label="Name">Kareem</td><td data-label="Phone No">7032284862</td></tr>
+<tr><td data-label="Route No">34</td><td data-label="Name">Kishan</td><td data-label="Phone No">9553471877</td></tr>
+<tr><td data-label="Route No">35</td><td data-label="Name">Srinivas</td><td data-label="Phone No">9951575889</td></tr>
+<tr><td data-label="Route No">36</td><td data-label="Name">Sridhar Reddy</td><td data-label="Phone No">9550299927</td></tr>
+<tr><td data-label="Route No">37</td><td data-label="Name">P. Dhasarath Reddy</td><td data-label="Phone No">9177770023</td></tr>
+<tr><td data-label="Route No">38</td><td data-label="Name">RamaChandra Reddy</td><td data-label="Phone No">9849286951</td></tr>
+<tr><td data-label="Route No">39</td><td data-label="Name">Bikshapathi</td><td data-label="Phone No">9701166973</td></tr>
+<tr><td data-label="Route No">40</td><td data-label="Name">M. Rafi</td><td data-label="Phone No">9059307770</td></tr>
+<tr><td data-label="Route No">41</td><td data-label="Name">A. Raju</td><td data-label="Phone No">8309266162</td></tr>
+<tr><td data-label="Route No">42</td><td data-label="Name">Laxma Reddy</td><td data-label="Phone No">9908304449</td></tr>
+<tr><td data-label="Route No">43</td><td data-label="Name">Asif</td><td data-label="Phone No">9515448661</td></tr>
+<tr><td data-label="Route No">44</td><td data-label="Name">Srinivas Reddy</td><td data-label="Phone No">9849330986</td></tr>
+<tr><td data-label="Route No">45</td><td data-label="Name">Krishna Reddy</td><td data-label="Phone No">8125725624</td></tr>
+<tr><td data-label="Route No">46</td><td data-label="Name">Krishna</td><td data-label="Phone No">9396566657</td></tr>
+<tr><td data-label="Route No">47</td><td data-label="Name">Ravinder Reddy</td><td data-label="Phone No">7382809308</td></tr>
+<tr><td data-label="Route No">48</td><td data-label="Name">Devender</td><td data-label="Phone No">9490001410</td></tr>
+<tr><td data-label="Route No">49</td><td data-label="Name">Venkatesh</td><td data-label="Phone No">9948948797</td></tr>
+<tr><td data-label="Route No">50</td><td data-label="Name">Yadaiah</td><td data-label="Phone No">9985061819</td></tr>
+
+</tbody>
+</table>
+
+</body>
+</html>

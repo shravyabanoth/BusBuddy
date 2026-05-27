@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display Routes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/display.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/buttons.css') }}">
+</head>
+<body>
+    <h1>Display Bus Stops</h1>
+    
+    <div class="search-container">
+        <input type="text" id="busNumber" placeholder="Enter Bus Number">
+        <button onclick="displayRoute()">Show Stops</button>
+    </div>
+
+    <div id="stops"></div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
